@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LinqFeatureLab.Tests/LinqFeatureLab.Tests.csproj" />
+  <Project Path="LinqFeatureLab/LinqFeatureLab.csproj" />
+</Solution>
